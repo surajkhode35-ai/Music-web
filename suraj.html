@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Music Web</title>
+    <style>
+    
+        body {
+            margin: 0;
+            padding: 20px;
+            background: #262626;
+            color: white;
+            min-height: 100vh;
+        }
+
+        h1 { color: #fff; }
+        h2 { color: #ffd700; padding-left: 10px; }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            gap: 20px;
+            margin-bottom: 40px;
+        }
+
+        .card {
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            padding: 15px;
+            border-radius: 12px;
+            text-align: center;
+            transition: transform 0.3s ease;
+        }
+
+        .card:hover {
+            transform: scale(1.05);
+            background: rgba(255, 255, 255, 0.2);
+        }
+
+        .card img {
+            width: 100%;
+            border-radius: 8px;
+            margin-bottom: 10px;
+            aspect-ratio: 1/1;
+            object-fit: cover;
+        }
+
+        .logo{
+          padding: 5px;
+          color: yellow;
+          background-color: black;
+          padding-left: 13px;
+          border-radius: 6px;
+        }
+
+        audio {
+            width: 100%;
+            height: 30px;
+            margin-top: 10px;
+            border-radius: 10px;
+        }
+
+        .about{
+            color: white; 
+        }
+    </style>
+</head>
+<body>
+
+   <div class="logo">
+     <h1>Songs</h1>
+   </div>
+ 
+    <h2>Trending Songs</h2>
+    <div class="grid">
+        <div class="card">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTuu4lzgpJJ13pm-Xf2mvqE5NNEFqfdNb3ip8kuwNoe-odJOaC59YwI_rOD&s=10">
+           Shararat 
+            <audio controls>
+                <source src="C:\Users\thaka\Downloads\WhatsApp Audio 2026-03-20 at 3.27.46 PM (1).mpeg">
+            </audio>
+        </div>
+
+        <div class="card">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQKrA50-2SFVJwtwDj_04aQ9HbsN2PDDD3erGdOiJkYyg&s">
+            Dooron Dooron
+            <audio controls>
+                <source src="C:\Users\thaka\Downloads\WhatsApp Audio 2026-03-20 at 3.27.46 PM (2).mpeg">
+            </audio>
+        </div>
+
+        <div class="card">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQTvo1hf4bSlhF8VCljFAUbNjLP2-3ERVk2EYDUChXl0A&s=10">
+            Saiyaara
+            <audio controls>
+                <source src="C:\Users\thaka\Downloads\WhatsApp Audio 2026-03-20 at 3.27.46 PM (3).mpeg">
+            </audio>
+        </div>
+
+        <div class="card">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTVwxxIzwrNznOKM_2WK6LiTlOvdpxBE8Swl-vyAAdL2g&s=10">
+            Na sata
+            <audio controls>
+                <source src="C:\Users\thaka\Downloads\WhatsApp Audio 2026-03-20 at 3.27.48 PM (2).mpeg">
+            </audio>
+        </div>
+    </div>
+
+    <h2>Famous Artist</h2>
+    <div class="grid">
+        <div class="card">
+            <img src="https://www.google.com/search?sca_esv=9246bc9b7addcc13&udm=2&fbs=ADc_l-aN0CWEZBOHjofHoaMMDiKpaEWjvZ2Py1XXV8d8KvlI3vWUtYx0DZdicpfE1faGYemg2KC4yuMPyQlIvlWqq2At2yMvCZgi_bwXXU0sv2NZz1ci8vvXN7qvH5d5H0L2gzDVa8EQXPOe03G6oWgM1i7mQuRVJZMw63JPM9jizs0p2p0CKnW3p6_iMTGuk3xLMjYD_G_SYUdHsIciM1dHUgViogBHUA&q=sidhu+moose+wala+singing+pose&sa=X&ved=2ahUKEwj6tcGJhL6TAxX3hq8BHUKZAzUQtKgLegQIGBAB&biw=676&bih=586&dpr=1#sv=CAMSVhoyKhBlLVd1dzg1aUUyZ1lmSHVNMg5XdXc4NWlFMmdZZkh1TToOWklSMGREa3VqbTJtc00gBCocCgZtb3NhaWMSEGUtV3V3ODVpRTJnWWZIdU0YADABGAcgj5WJKDACSggQARgBIAEoAQ">
+            Sidhhu Moosewala
+        </div>
+
+    
+        <div class="card">
+            <img src="https://www.google.com/search?q=shreya+goshal+singing+pose&sca_esv=9246bc9b7addcc13&udm=2&biw=676&bih=586&ei=EWXFaa6IPOyOvr0PzJex-Qg&ved=0ahUKEwju1NaLhL6TAxVsh68BHcxLLI8Q4dUDCBI&uact=5&oq=shreya+goshal+singing+pose&gs_lp=Egtnd3Mtd2l6LWltZyIac2hyZXlhIGdvc2hhbCBzaW5naW5nIHBvc2VIsvoBUABYjekBcBB4AJABAJgB4AGgAeEmqgEGMC4yNS4zuAEDyAEA-AEBmAIGoALUAcICBhAAGAcYHsICChAAGIAEGEMYigXCAggQABgHGAgYHsICCBAAGAUYBxgemAMAkgcDNS4xoAf_FLIHAzAuMbgHtwHCBwcwLjIuMy4xyAcpgAgA&sclient=gws-wiz-img#sv=CAMSVhoyKhBlLS1BSzQ4Wlkwc3k1azZNMg4tQUs0OFpZMHN5NWs2TToOWmdVVkFLUkZXNXlOM00gBCocCgZtb3NhaWMSEGUtLUFLNDhaWTBzeTVrNk0YADABGAcgnf3l-ggwAkoIEAEYASABKAE">
+             Shreya Goshal
+        </div>
+    </div>
+
+
+
+     
+    <div class="about">
+        <h1 align="center">About us</h1>
+        <p align="center">Contact us : +91 9359448511</p>
+      
+        <p align="center">Join us on : Instagram, Facebook</p>
+    </div>
+
+</body>
+</html>
